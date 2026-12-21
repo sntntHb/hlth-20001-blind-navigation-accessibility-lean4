@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20001: Assistive Navigation for Blind and Visually Impaired Users, Multimodal Detection, and Latency Safety Margins",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20001: Navigation Systems for the Blind and Visually Impaired (Real & Araujo, Sensors 2019)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "assistive-technology",
+    "accessibility",
+    "public-health",
+    "hlth-20001"
+  ]
+}
