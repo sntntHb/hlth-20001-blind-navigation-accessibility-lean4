@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20001: Assistive Navigation for Blind and Visually Impaired Users, Multimodal Detection, and Latency Safety Margins",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20001: Navigation Systems for the Blind and Visually Impaired (Real & Araujo, Sensors 2019)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20001: Assistive Navigation for Blind and Visually Impaired Users, Multimodal Detection, and Latency Safety Margins",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20001</strong> (Santiago Real and Alvaro Araujo, <em>Navigation Systems for the Blind and Visually Impaired: Past Work, Challenges, and Open Problems</em>, <em>Sensors</em>, 19(15):3404, 2019, DOI: 10.3390/s19153404), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Assistive Navigation for Blind and Visually Impaired Users, Multimodal Detection, and Latency Safety Margins</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>multimodal_obstacle_detection_miss_bound</code> shows that for independent miss rates <code>m1, m2 ∈ (0, 1)</code>, joint miss rate <code>m1·m2</code> lies strictly below both <code>m1</code> and <code>m2</code>, with reductions <code>m1(1 − m2)</code> and <code>(1 − m1)m2</code>; (2) <code>cognitive_load_latency_safety_margin</code> (cognitive load latency safety margin) establishes <code>(v · t1 &lt; D ↔ t1 &lt; D / v) ∧ (D − v · t2) − (D − v · t1) = v · (t1 − t2) ∧ D − v · t1 &lt; D − v · t2</code>; (3) <code>assistive_device_affordability_adoption_gain</code> (assistive device affordability adoption gain) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (4) <code>urban_accessibility_mobility_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · m0 i) &lt; finSum (fun i =&gt; N i · m1 i)</code>). A concrete exact-rational witness <code>blind_navigation_witness</code> over <code>RatQ</code> verifies <code>m1 = 1/10, m2 = 1/5</code> satisfying <code>m1·m2 = 1/50 ∧ m1·m2 &lt; m1</code>.</p><p>All proofs are machine-checked in <code>BlindNavigationAccessibilityResolution.lean</code> (1,191 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20001-blind-navigation-accessibility-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "accessibility",
     "public-health",
     "hlth-20001"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3390/s19153404",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
